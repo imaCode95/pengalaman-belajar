@@ -4,4 +4,11 @@ Pengalaman Belajar di Dicoding
 Belajar kelas memulai pemograman dengan Java. (Progress 21%)<br>
 --
 *- Belajar tentang apa itu Java, dan alasan menggunakannya.*<br>
-*- Belajar tools yang akan digunakan, untuk menjalankan bahasa pempgramman Java.*
+*- Belajar tools yang akan digunakan, untuk menjalankan bahasa pempgramman Java.*<br>
+
+15 Juni 2021
+Belajar kelas Memulai Pemrograman dengan Java. (Progres 56%)<br>
+--
+*- Belajar dasar-dasar Java, seperti struktur dasar, tipe data, string, operator, input output, dan array.<br>*
+*- Belajar control flow dalam Java, seperti perulangan dan percabangan.<br>*
+*- Belajar tipe data koleksi, seperti list, set, dan map.<br>*
